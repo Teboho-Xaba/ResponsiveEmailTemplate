@@ -3,3 +3,86 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  background: #ccc;
+}
+
+img {
+  border: none;
+}
+.wrapper {
+  width: 100%;
+  table-layout: fixed;
+  background-color: #ccc;
+  padding-bottom: 60px;
+}
+.main {
+  background-color: #fff;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 720px;
+  border-spacing: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #171a1b;
+}
+.two-cols {
+  text-align: center;
+  font-size: 0;
+}
+.two-cols .column {
+  width: 100%;
+  max-width: 300px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+
+.three-cols {
+  text-align: center;
+  font-size: 0;
+  padding-block: 16px;
+}
+.three-cols .column {
+  width: 100%;
+  max-width: 200px;
+  display: inline-block;
+  vertical-align: top;
+  text-align: center;
+}
+.three-cols .padding {
+  padding: 16px;
+}
+.three-cols .content {
+  font-size: 15px;
+  line-height: 20px;
+  padding: 0 4px;
+}
+
+.two-cols.last {
+  padding: 15px 0;
+}
+.two-cols .padding {
+  padding: 20px;
+}
+.two-cols .content {
+  font-size: 15px;
+  line-height: 20px;
+  text-align: left;
+}
+.button {
+  background-color: #fff;
+  color: #171a1b;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.button-dark {
+  background-color: #171a1b;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+}
